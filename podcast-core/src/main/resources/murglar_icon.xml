@@ -1,0 +1,37 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Микрофон — силуэт без фона -->
+    <!-- Корпус микрофона -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,10 A18,18 0 0,1 68,28 L68,52 A18,18 0 0,1 32,52 L32,28 A18,18 0 0,1 50,10 Z"/>
+
+    <!-- Дуга вокруг микрофона -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M22,48 Q22,76 50,76 Q78,76 78,48"/>
+
+    <!-- Стойка -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M50,76 L50,88"/>
+
+    <!-- Подставка -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M34,88 L66,88"/>
+
+</vector>
